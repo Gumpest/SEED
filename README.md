@@ -2,7 +2,7 @@
 
 <h1>
   <img src="assets/logo.png" width="40" align="center">
-  SEED: Targeted Data Selection by Weighted Independent Set
+  SEED: Targeted Data Selection via Doubly Calibrated Graphs
 </h1>
 
 <h5 align="center"> 
@@ -10,11 +10,9 @@
 [Yuan Zhang](https://gumpest.github.io/)<sup>1</sup>,
 [Lifeng Guo]()<sup>2</sup>,
 [Junwen Pan](https://scholar.google.com/citations?user=YvgX3sUAAAAJ&hl=en&oi=sra)<sup>3</sup>,
-[Wenzhao Zheng](https://wzzheng.net/)<sup>4</sup>,
 
-[Wen Zhou]()<sup>5</sup>,
+[Wenzhao Zheng](https://wzzheng.net/)<sup>4</sup>,
 [Kuan Cheng](https://cfcs.pku.edu.cn/people/faculty/kuancheng/index.htm)<sup>1</sup>,
-[Kurt Keutzer](http://people.eecs.berkeley.edu/~keutzer/)<sup>4</sup>,
 [Shanghang Zhang](https://idm.pku.edu.cn/info/1017/1598.htm)<sup>1✉️</sup>
 
 <sup>1</sup>School of Computer Science, Peking University
